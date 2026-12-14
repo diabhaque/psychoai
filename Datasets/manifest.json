@@ -2,21 +2,27 @@
   "datasets": {
     "genetic_rg": {
       "path": "Datasets/Preprocessed/genetic_rg",
-      "where": "not uploaded",
-      "drive_id": null,
-      "description": "SNP genetic correlations between psychiatric disorders (PGC 2025, Grotzinger 2022), one row per pair."
+      "where": "drive",
+      "drive_id": "1BhN_KRlZKh-R3Rh7EtfulHRxM1rpWtFk",
+      "description": "SNP genetic correlations between psychiatric disorders (PGC 2025, Grotzinger 2022), one row per pair.",
+      "bytes": 1234,
+      "sha256": "8ea72bcffa7adc6805961d5c2974502aa73b395a64ed950117adadba4e9fee94"
     },
     "genetics_raw": {
       "path": "Datasets/Raw/genetics",
-      "where": "not uploaded",
-      "drive_id": null,
-      "description": "Supplementary tables (xlsx) of the two Nature papers the genetic correlations come from."
+      "where": "drive",
+      "drive_id": "1u39_HvgfwXJ0MftR3Psbp5PcNKGoNfCH",
+      "description": "Supplementary tables (xlsx) of the two Nature papers the genetic correlations come from.",
+      "bytes": 4019786,
+      "sha256": "4ac178708bca563a4b4e1e01ed997ac7b6a335a9222359fef124bf48b5754771"
     },
     "concept_vectors_v1": {
       "path": "Datasets/Preprocessed/concept_vectors_v1",
-      "where": "not uploaded",
-      "drive_id": null,
-      "description": "Subreddit concept vectors (Qwen2.5-7B, abliterated, VL) for posts/comments/both at hidden states 12, 20, 24."
+      "where": "drive",
+      "drive_id": "1iKCTlOqetfaRQnyupBz7Kzb-7FezGnHq",
+      "description": "Subreddit concept vectors (Qwen2.5-7B, abliterated, VL) for posts/comments/both at hidden states 12, 20, 24.",
+      "bytes": 72191799,
+      "sha256": "6cb1d69ee009bb20495bcbb1c415e464a36419b8a99ba3a37c2ea83b5915defc"
     },
     "psydef": {
       "path": "Datasets/Preprocessed/psydef",
