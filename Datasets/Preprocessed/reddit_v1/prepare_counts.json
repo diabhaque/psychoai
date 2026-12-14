@@ -1,0 +1,1154 @@
+{
+ "Gangstalking|posts": {
+  "group": "gangstalking",
+  "role": "state",
+  "downloaded": 17900,
+  "usable_unique": 7976,
+  "authors": 4040,
+  "sampled": 2000
+ },
+ "Gangstalking|comments": {
+  "group": "gangstalking",
+  "role": "state",
+  "downloaded": 20600,
+  "usable_unique": 7954,
+  "authors": 1424,
+  "sampled": 2000
+ },
+ "TargetedIndividuals|posts": {
+  "group": "gangstalking",
+  "role": "state",
+  "downloaded": 1571,
+  "usable_unique": 521,
+  "authors": 127,
+  "sampled": 219
+ },
+ "TargetedIndividuals|comments": {
+  "group": "gangstalking",
+  "role": "state",
+  "downloaded": 3434,
+  "usable_unique": 1363,
+  "authors": 206,
+  "sampled": 485
+ },
+ "OTIR|posts": {
+  "group": "gangstalking",
+  "role": "state",
+  "downloaded": 514,
+  "usable_unique": 255,
+  "authors": 91,
+  "sampled": 150
+ },
+ "OTIR|comments": {
+  "group": "gangstalking",
+  "role": "state",
+  "downloaded": 1904,
+  "usable_unique": 970,
+  "authors": 224,
+  "sampled": 499
+ },
+ "technostalking|posts": {
+  "group": "gangstalking",
+  "role": "state",
+  "downloaded": 194,
+  "usable_unique": 28,
+  "authors": 5,
+  "sampled": 14
+ },
+ "technostalking|comments": {
+  "group": "gangstalking",
+  "role": "state",
+  "downloaded": 430,
+  "usable_unique": 196,
+  "authors": 25,
+  "sampled": 62
+ },
+ "targetedenergyweapons|posts": {
+  "group": "gangstalking",
+  "role": "state",
+  "downloaded": 10969,
+  "usable_unique": 4325,
+  "authors": 478,
+  "sampled": 858
+ },
+ "targetedenergyweapons|comments": {
+  "group": "gangstalking",
+  "role": "state",
+  "downloaded": 17500,
+  "usable_unique": 7954,
+  "authors": 699,
+  "sampled": 1764
+ },
+ "EDAnonymous|posts": {
+  "group": "eating_disorder",
+  "role": "state",
+  "downloaded": 9700,
+  "usable_unique": 7984,
+  "authors": 4451,
+  "sampled": 2000
+ },
+ "EDAnonymous|comments": {
+  "group": "eating_disorder",
+  "role": "state",
+  "downloaded": 18200,
+  "usable_unique": 8021,
+  "authors": 2607,
+  "sampled": 2000
+ },
+ "AnorexiaNervosa|posts": {
+  "group": "eating_disorder",
+  "role": "state",
+  "downloaded": 9500,
+  "usable_unique": 7985,
+  "authors": 3941,
+  "sampled": 2000
+ },
+ "AnorexiaNervosa|comments": {
+  "group": "eating_disorder",
+  "role": "state",
+  "downloaded": 20300,
+  "usable_unique": 7996,
+  "authors": 2709,
+  "sampled": 2000
+ },
+ "EatingDisorders|posts": {
+  "group": "eating_disorder",
+  "role": "state",
+  "downloaded": 12000,
+  "usable_unique": 8013,
+  "authors": 6351,
+  "sampled": 2000
+ },
+ "EatingDisorders|comments": {
+  "group": "eating_disorder",
+  "role": "state",
+  "downloaded": 15800,
+  "usable_unique": 8036,
+  "authors": 2891,
+  "sampled": 2000
+ },
+ "BingeEatingDisorder|posts": {
+  "group": "eating_disorder",
+  "role": "state",
+  "downloaded": 9500,
+  "usable_unique": 8002,
+  "authors": 4966,
+  "sampled": 2000
+ },
+ "BingeEatingDisorder|comments": {
+  "group": "eating_disorder",
+  "role": "state",
+  "downloaded": 16600,
+  "usable_unique": 8001,
+  "authors": 2487,
+  "sampled": 2000
+ },
+ "proED|posts": {
+  "group": "eating_disorder",
+  "role": "state",
+  "downloaded": 13300,
+  "usable_unique": 8015,
+  "authors": 2881,
+  "sampled": 2000
+ },
+ "proED|comments": {
+  "group": "eating_disorder",
+  "role": "state",
+  "downloaded": 17700,
+  "usable_unique": 7971,
+  "authors": 1790,
+  "sampled": 2000
+ },
+ "fuckeatingdisorders|posts": {
+  "group": "eating_disorder",
+  "role": "recovery",
+  "downloaded": 10200,
+  "usable_unique": 8018,
+  "authors": 3538,
+  "sampled": 2000
+ },
+ "fuckeatingdisorders|comments": {
+  "group": "eating_disorder",
+  "role": "recovery",
+  "downloaded": 21200,
+  "usable_unique": 8006,
+  "authors": 1545,
+  "sampled": 2000
+ },
+ "loseit|posts": {
+  "group": "eating_disorder",
+  "role": "control",
+  "downloaded": 10200,
+  "usable_unique": 8020,
+  "authors": 6360,
+  "sampled": 2000
+ },
+ "loseit|comments": {
+  "group": "eating_disorder",
+  "role": "control",
+  "downloaded": 13700,
+  "usable_unique": 8025,
+  "authors": 3048,
+  "sampled": 2000
+ },
+ "BPD|posts": {
+  "group": "bpd_selfharm",
+  "role": "state",
+  "downloaded": 11100,
+  "usable_unique": 7989,
+  "authors": 5597,
+  "sampled": 2000
+ },
+ "BPD|comments": {
+  "group": "bpd_selfharm",
+  "role": "state",
+  "downloaded": 16100,
+  "usable_unique": 8035,
+  "authors": 2970,
+  "sampled": 2000
+ },
+ "selfharm|posts": {
+  "group": "bpd_selfharm",
+  "role": "state",
+  "downloaded": 9100,
+  "usable_unique": 8062,
+  "authors": 4995,
+  "sampled": 2000
+ },
+ "selfharm|comments": {
+  "group": "bpd_selfharm",
+  "role": "state",
+  "downloaded": 18300,
+  "usable_unique": 7999,
+  "authors": 2784,
+  "sampled": 2000
+ },
+ "BPDlovedones|posts": {
+  "group": "bpd_selfharm",
+  "role": "about",
+  "downloaded": 8900,
+  "usable_unique": 8036,
+  "authors": 4292,
+  "sampled": 2000
+ },
+ "BPDlovedones|comments": {
+  "group": "bpd_selfharm",
+  "role": "about",
+  "downloaded": 14200,
+  "usable_unique": 8037,
+  "authors": 1784,
+  "sampled": 2000
+ },
+ "asktransgender|posts": {
+  "group": "gender",
+  "role": "state",
+  "downloaded": 9900,
+  "usable_unique": 7989,
+  "authors": 5950,
+  "sampled": 2000
+ },
+ "asktransgender|comments": {
+  "group": "gender",
+  "role": "state",
+  "downloaded": 13800,
+  "usable_unique": 8001,
+  "authors": 2929,
+  "sampled": 2000
+ },
+ "transgender|posts": {
+  "group": "gender",
+  "role": "state",
+  "downloaded": 79263,
+  "usable_unique": 6839,
+  "authors": 1033,
+  "sampled": 1362
+ },
+ "transgender|comments": {
+  "group": "gender",
+  "role": "state",
+  "downloaded": 21700,
+  "usable_unique": 7999,
+  "authors": 1857,
+  "sampled": 2000
+ },
+ "MtF|posts": {
+  "group": "gender",
+  "role": "state",
+  "downloaded": 10500,
+  "usable_unique": 8045,
+  "authors": 5184,
+  "sampled": 2000
+ },
+ "MtF|comments": {
+  "group": "gender",
+  "role": "state",
+  "downloaded": 17400,
+  "usable_unique": 8047,
+  "authors": 3103,
+  "sampled": 2000
+ },
+ "ftm|posts": {
+  "group": "gender",
+  "role": "state",
+  "downloaded": 9600,
+  "usable_unique": 8059,
+  "authors": 5806,
+  "sampled": 2000
+ },
+ "ftm|comments": {
+  "group": "gender",
+  "role": "state",
+  "downloaded": 15600,
+  "usable_unique": 8003,
+  "authors": 3029,
+  "sampled": 2000
+ },
+ "NonBinary|posts": {
+  "group": "gender",
+  "role": "state",
+  "downloaded": 15500,
+  "usable_unique": 8002,
+  "authors": 5649,
+  "sampled": 2000
+ },
+ "NonBinary|comments": {
+  "group": "gender",
+  "role": "state",
+  "downloaded": 21900,
+  "usable_unique": 8002,
+  "authors": 3178,
+  "sampled": 2000
+ },
+ "GenderDysphoria|posts": {
+  "group": "gender",
+  "role": "state",
+  "downloaded": 5655,
+  "usable_unique": 3899,
+  "authors": 3028,
+  "sampled": 2000
+ },
+ "GenderDysphoria|comments": {
+  "group": "gender",
+  "role": "state",
+  "downloaded": 16300,
+  "usable_unique": 8019,
+  "authors": 2603,
+  "sampled": 2000
+ },
+ "detrans|posts": {
+  "group": "gender",
+  "role": "state",
+  "downloaded": 14800,
+  "usable_unique": 7979,
+  "authors": 3595,
+  "sampled": 2000
+ },
+ "detrans|comments": {
+  "group": "gender",
+  "role": "state",
+  "downloaded": 16000,
+  "usable_unique": 7998,
+  "authors": 1125,
+  "sampled": 2000
+ },
+ "trees|posts": {
+  "group": "cannabis",
+  "role": "state",
+  "downloaded": 17200,
+  "usable_unique": 7970,
+  "authors": 6038,
+  "sampled": 2000
+ },
+ "trees|comments": {
+  "group": "cannabis",
+  "role": "state",
+  "downloaded": 30300,
+  "usable_unique": 8017,
+  "authors": 4301,
+  "sampled": 2000
+ },
+ "microgrowery|posts": {
+  "group": "cannabis",
+  "role": "state",
+  "downloaded": 13700,
+  "usable_unique": 7999,
+  "authors": 3932,
+  "sampled": 2000
+ },
+ "microgrowery|comments": {
+  "group": "cannabis",
+  "role": "state",
+  "downloaded": 26400,
+  "usable_unique": 8011,
+  "authors": 2374,
+  "sampled": 2000
+ },
+ "Petioles|posts": {
+  "group": "cannabis",
+  "role": "state",
+  "downloaded": 9300,
+  "usable_unique": 8030,
+  "authors": 5291,
+  "sampled": 2000
+ },
+ "Petioles|comments": {
+  "group": "cannabis",
+  "role": "state",
+  "downloaded": 14700,
+  "usable_unique": 8005,
+  "authors": 2964,
+  "sampled": 2000
+ },
+ "leaves|posts": {
+  "group": "cannabis",
+  "role": "recovery",
+  "downloaded": 9800,
+  "usable_unique": 7681,
+  "authors": 5112,
+  "sampled": 2000
+ },
+ "leaves|comments": {
+  "group": "cannabis",
+  "role": "recovery",
+  "downloaded": 15700,
+  "usable_unique": 8004,
+  "authors": 3564,
+  "sampled": 2000
+ },
+ "meth|posts": {
+  "group": "meth",
+  "role": "state",
+  "downloaded": 16000,
+  "usable_unique": 7986,
+  "authors": 3690,
+  "sampled": 2000
+ },
+ "meth|comments": {
+  "group": "meth",
+  "role": "state",
+  "downloaded": 29500,
+  "usable_unique": 8003,
+  "authors": 1959,
+  "sampled": 2000
+ },
+ "crystalmeth|posts": {
+  "group": "meth",
+  "role": "state",
+  "downloaded": 35,
+  "usable_unique": 8,
+  "authors": 8,
+  "sampled": 8
+ },
+ "crystalmeth|comments": {
+  "group": "meth",
+  "role": "state",
+  "downloaded": 32,
+  "usable_unique": 9,
+  "authors": 8,
+  "sampled": 9
+ },
+ "REDDITORSINRECOVERY|posts": {
+  "group": "meth",
+  "role": "recovery",
+  "downloaded": 11200,
+  "usable_unique": 7988,
+  "authors": 5696,
+  "sampled": 2000
+ },
+ "REDDITORSINRECOVERY|comments": {
+  "group": "meth",
+  "role": "recovery",
+  "downloaded": 14200,
+  "usable_unique": 8016,
+  "authors": 2860,
+  "sampled": 2000
+ },
+ "Morgellons|posts": {
+  "group": "morgellons",
+  "role": "state",
+  "downloaded": 1272,
+  "usable_unique": 854,
+  "authors": 378,
+  "sampled": 709
+ },
+ "Morgellons|comments": {
+  "group": "morgellons",
+  "role": "state",
+  "downloaded": 17300,
+  "usable_unique": 7972,
+  "authors": 829,
+  "sampled": 2000
+ },
+ "Lyme|posts": {
+  "group": "morgellons",
+  "role": "state",
+  "downloaded": 10200,
+  "usable_unique": 7967,
+  "authors": 3884,
+  "sampled": 2000
+ },
+ "Lyme|comments": {
+  "group": "morgellons",
+  "role": "state",
+  "downloaded": 18700,
+  "usable_unique": 7945,
+  "authors": 1419,
+  "sampled": 2000
+ },
+ "eczema|posts": {
+  "group": "morgellons",
+  "role": "control",
+  "downloaded": 9400,
+  "usable_unique": 8016,
+  "authors": 5837,
+  "sampled": 2000
+ },
+ "eczema|comments": {
+  "group": "morgellons",
+  "role": "control",
+  "downloaded": 16100,
+  "usable_unique": 7960,
+  "authors": 3323,
+  "sampled": 2000
+ },
+ "scabies|posts": {
+  "group": "morgellons",
+  "role": "control",
+  "downloaded": 11600,
+  "usable_unique": 7847,
+  "authors": 4983,
+  "sampled": 2000
+ },
+ "scabies|comments": {
+  "group": "morgellons",
+  "role": "control",
+  "downloaded": 17800,
+  "usable_unique": 7952,
+  "authors": 2082,
+  "sampled": 2000
+ },
+ "Fibromyalgia|posts": {
+  "group": "somatic",
+  "role": "state",
+  "downloaded": 10200,
+  "usable_unique": 8052,
+  "authors": 4725,
+  "sampled": 2000
+ },
+ "Fibromyalgia|comments": {
+  "group": "somatic",
+  "role": "state",
+  "downloaded": 14900,
+  "usable_unique": 8038,
+  "authors": 2691,
+  "sampled": 2000
+ },
+ "cfs|posts": {
+  "group": "somatic",
+  "role": "state",
+  "downloaded": 9100,
+  "usable_unique": 8041,
+  "authors": 3188,
+  "sampled": 2000
+ },
+ "cfs|comments": {
+  "group": "somatic",
+  "role": "state",
+  "downloaded": 14800,
+  "usable_unique": 8030,
+  "authors": 1773,
+  "sampled": 2000
+ },
+ "MCS|posts": {
+  "group": "somatic",
+  "role": "state",
+  "downloaded": 30,
+  "usable_unique": 6,
+  "authors": 2,
+  "sampled": 6
+ },
+ "MCS|comments": {
+  "group": "somatic",
+  "role": "state",
+  "downloaded": 74,
+  "usable_unique": 8,
+  "authors": 2,
+  "sampled": 8
+ },
+ "emfsensitivity|posts": {
+  "group": "somatic",
+  "role": "state",
+  "downloaded": 5,
+  "usable_unique": 1,
+  "authors": 1,
+  "sampled": 1
+ },
+ "emfsensitivity|comments": {
+  "group": "somatic",
+  "role": "state",
+  "downloaded": 4,
+  "usable_unique": 3,
+  "authors": 2,
+  "sampled": 3
+ },
+ "glutenfree|posts": {
+  "group": "somatic",
+  "role": "state",
+  "downloaded": 12700,
+  "usable_unique": 8011,
+  "authors": 5469,
+  "sampled": 2000
+ },
+ "glutenfree|comments": {
+  "group": "somatic",
+  "role": "state",
+  "downloaded": 23000,
+  "usable_unique": 8003,
+  "authors": 3771,
+  "sampled": 2000
+ },
+ "Celiac|posts": {
+  "group": "somatic",
+  "role": "control",
+  "downloaded": 10300,
+  "usable_unique": 8027,
+  "authors": 5274,
+  "sampled": 2000
+ },
+ "Celiac|comments": {
+  "group": "somatic",
+  "role": "control",
+  "downloaded": 16900,
+  "usable_unique": 8024,
+  "authors": 2904,
+  "sampled": 2000
+ },
+ "rheumatoid|posts": {
+  "group": "somatic",
+  "role": "control",
+  "downloaded": 10100,
+  "usable_unique": 7983,
+  "authors": 4501,
+  "sampled": 2000
+ },
+ "rheumatoid|comments": {
+  "group": "somatic",
+  "role": "control",
+  "downloaded": 14700,
+  "usable_unique": 8011,
+  "authors": 2326,
+  "sampled": 2000
+ },
+ "conspiracy|posts": {
+  "group": "conspiracy",
+  "role": "state",
+  "downloaded": 15500,
+  "usable_unique": 7985,
+  "authors": 4465,
+  "sampled": 2000
+ },
+ "conspiracy|comments": {
+  "group": "conspiracy",
+  "role": "state",
+  "downloaded": 34700,
+  "usable_unique": 7985,
+  "authors": 3609,
+  "sampled": 2000
+ },
+ "conspiracytheories|posts": {
+  "group": "conspiracy",
+  "role": "state",
+  "downloaded": 17400,
+  "usable_unique": 7966,
+  "authors": 6133,
+  "sampled": 2000
+ },
+ "conspiracytheories|comments": {
+  "group": "conspiracy",
+  "role": "state",
+  "downloaded": 28800,
+  "usable_unique": 7996,
+  "authors": 3225,
+  "sampled": 2000
+ },
+ "greatawakening|posts": {
+  "group": "conspiracy",
+  "role": "state",
+  "downloaded": 44300,
+  "usable_unique": 8008,
+  "authors": 2883,
+  "sampled": 2000
+ },
+ "greatawakening|comments": {
+  "group": "conspiracy",
+  "role": "state",
+  "downloaded": 29800,
+  "usable_unique": 7976,
+  "authors": 2306,
+  "sampled": 2000
+ },
+ "QAnonCasualties|posts": {
+  "group": "conspiracy",
+  "role": "about",
+  "downloaded": 9500,
+  "usable_unique": 7967,
+  "authors": 5329,
+  "sampled": 2000
+ },
+ "QAnonCasualties|comments": {
+  "group": "conspiracy",
+  "role": "about",
+  "downloaded": 16300,
+  "usable_unique": 8001,
+  "authors": 2814,
+  "sampled": 2000
+ },
+ "skeptic|posts": {
+  "group": "conspiracy",
+  "role": "control",
+  "downloaded": 50600,
+  "usable_unique": 7991,
+  "authors": 4542,
+  "sampled": 2000
+ },
+ "skeptic|comments": {
+  "group": "conspiracy",
+  "role": "control",
+  "downloaded": 18200,
+  "usable_unique": 8040,
+  "authors": 2486,
+  "sampled": 2000
+ },
+ "astrology|posts": {
+  "group": "new_age",
+  "role": "state",
+  "downloaded": 90400,
+  "usable_unique": 7996,
+  "authors": 5321,
+  "sampled": 2000
+ },
+ "astrology|comments": {
+  "group": "new_age",
+  "role": "state",
+  "downloaded": 17300,
+  "usable_unique": 7982,
+  "authors": 3906,
+  "sampled": 2000
+ },
+ "Crystals|posts": {
+  "group": "new_age",
+  "role": "state",
+  "downloaded": 18800,
+  "usable_unique": 7894,
+  "authors": 4506,
+  "sampled": 2000
+ },
+ "Crystals|comments": {
+  "group": "new_age",
+  "role": "state",
+  "downloaded": 49200,
+  "usable_unique": 8006,
+  "authors": 2325,
+  "sampled": 2000
+ },
+ "energy_work|posts": {
+  "group": "new_age",
+  "role": "state",
+  "downloaded": 10300,
+  "usable_unique": 8042,
+  "authors": 5230,
+  "sampled": 2000
+ },
+ "energy_work|comments": {
+  "group": "new_age",
+  "role": "state",
+  "downloaded": 17900,
+  "usable_unique": 7965,
+  "authors": 2733,
+  "sampled": 2000
+ },
+ "Reiki|posts": {
+  "group": "new_age",
+  "role": "state",
+  "downloaded": 12900,
+  "usable_unique": 7937,
+  "authors": 4701,
+  "sampled": 2000
+ },
+ "Reiki|comments": {
+  "group": "new_age",
+  "role": "state",
+  "downloaded": 20200,
+  "usable_unique": 7833,
+  "authors": 1780,
+  "sampled": 2000
+ },
+ "herbalism|posts": {
+  "group": "new_age",
+  "role": "state",
+  "downloaded": 11500,
+  "usable_unique": 7987,
+  "authors": 5647,
+  "sampled": 2000
+ },
+ "herbalism|comments": {
+  "group": "new_age",
+  "role": "state",
+  "downloaded": 21300,
+  "usable_unique": 7996,
+  "authors": 3134,
+  "sampled": 2000
+ },
+ "spirituality|posts": {
+  "group": "new_age",
+  "role": "state",
+  "downloaded": 12300,
+  "usable_unique": 8019,
+  "authors": 5725,
+  "sampled": 2000
+ },
+ "spirituality|comments": {
+  "group": "new_age",
+  "role": "state",
+  "downloaded": 15900,
+  "usable_unique": 8011,
+  "authors": 2287,
+  "sampled": 2000
+ },
+ "homeopathy|posts": {
+  "group": "new_age",
+  "role": "state",
+  "downloaded": 2393,
+  "usable_unique": 1198,
+  "authors": 623,
+  "sampled": 974
+ },
+ "homeopathy|comments": {
+  "group": "new_age",
+  "role": "state",
+  "downloaded": 11543,
+  "usable_unique": 5187,
+  "authors": 853,
+  "sampled": 2000
+ },
+ "astronomy|posts": {
+  "group": "new_age",
+  "role": "control",
+  "downloaded": 15500,
+  "usable_unique": 7940,
+  "authors": 4819,
+  "sampled": 2000
+ },
+ "astronomy|comments": {
+  "group": "new_age",
+  "role": "control",
+  "downloaded": 34200,
+  "usable_unique": 7970,
+  "authors": 4050,
+  "sampled": 2000
+ },
+ "ADHD|posts": {
+  "group": "adhd",
+  "role": "state",
+  "downloaded": 18000,
+  "usable_unique": 8008,
+  "authors": 6432,
+  "sampled": 2000
+ },
+ "ADHD|comments": {
+  "group": "adhd",
+  "role": "state",
+  "downloaded": 15800,
+  "usable_unique": 8020,
+  "authors": 4490,
+  "sampled": 2000
+ },
+ "adhdwomen|posts": {
+  "group": "adhd",
+  "role": "state",
+  "downloaded": 8900,
+  "usable_unique": 8035,
+  "authors": 6366,
+  "sampled": 2000
+ },
+ "adhdwomen|comments": {
+  "group": "adhd",
+  "role": "state",
+  "downloaded": 16000,
+  "usable_unique": 8012,
+  "authors": 4085,
+  "sampled": 2000
+ },
+ "adhd_college|posts": {
+  "group": "adhd",
+  "role": "state",
+  "downloaded": 3241,
+  "usable_unique": 2218,
+  "authors": 1602,
+  "sampled": 2000
+ },
+ "adhd_college|comments": {
+  "group": "adhd",
+  "role": "state",
+  "downloaded": 14300,
+  "usable_unique": 7997,
+  "authors": 3513,
+  "sampled": 2000
+ },
+ "ADHD_Programmers|posts": {
+  "group": "adhd",
+  "role": "state",
+  "downloaded": 11000,
+  "usable_unique": 7952,
+  "authors": 5045,
+  "sampled": 2000
+ },
+ "ADHD_Programmers|comments": {
+  "group": "adhd",
+  "role": "state",
+  "downloaded": 15100,
+  "usable_unique": 7984,
+  "authors": 3069,
+  "sampled": 2000
+ },
+ "ptsd|posts": {
+  "group": "ptsd",
+  "role": "state",
+  "downloaded": 8600,
+  "usable_unique": 8054,
+  "authors": 6062,
+  "sampled": 2000
+ },
+ "ptsd|comments": {
+  "group": "ptsd",
+  "role": "state",
+  "downloaded": 17300,
+  "usable_unique": 8023,
+  "authors": 3425,
+  "sampled": 2000
+ },
+ "CPTSD|posts": {
+  "group": "ptsd",
+  "role": "state",
+  "downloaded": 8800,
+  "usable_unique": 8000,
+  "authors": 5287,
+  "sampled": 2000
+ },
+ "CPTSD|comments": {
+  "group": "ptsd",
+  "role": "state",
+  "downloaded": 16800,
+  "usable_unique": 8037,
+  "authors": 3098,
+  "sampled": 2000
+ },
+ "CPTSDNextSteps|posts": {
+  "group": "ptsd",
+  "role": "recovery",
+  "downloaded": 3713,
+  "usable_unique": 1701,
+  "authors": 945,
+  "sampled": 1502
+ },
+ "CPTSDNextSteps|comments": {
+  "group": "ptsd",
+  "role": "recovery",
+  "downloaded": 15500,
+  "usable_unique": 8013,
+  "authors": 3283,
+  "sampled": 2000
+ },
+ "veterans|posts": {
+  "group": "ptsd",
+  "role": "state",
+  "downloaded": 14100,
+  "usable_unique": 7981,
+  "authors": 6319,
+  "sampled": 2000
+ },
+ "veterans|comments": {
+  "group": "ptsd",
+  "role": "state",
+  "downloaded": 19200,
+  "usable_unique": 7997,
+  "authors": 3800,
+  "sampled": 2000
+ },
+ "sexualassault|posts": {
+  "group": "ptsd",
+  "role": "state",
+  "downloaded": 9100,
+  "usable_unique": 7980,
+  "authors": 6327,
+  "sampled": 2000
+ },
+ "sexualassault|comments": {
+  "group": "ptsd",
+  "role": "state",
+  "downloaded": 23900,
+  "usable_unique": 8006,
+  "authors": 2858,
+  "sampled": 2000
+ },
+ "rapecounseling|posts": {
+  "group": "ptsd",
+  "role": "state",
+  "downloaded": 9600,
+  "usable_unique": 7950,
+  "authors": 6195,
+  "sampled": 2000
+ },
+ "rapecounseling|comments": {
+  "group": "ptsd",
+  "role": "state",
+  "downloaded": 22800,
+  "usable_unique": 8011,
+  "authors": 2877,
+  "sampled": 2000
+ },
+ "depression|posts": {
+  "group": "anchor_dx",
+  "role": "state",
+  "downloaded": 10800,
+  "usable_unique": 7994,
+  "authors": 6808,
+  "sampled": 2000
+ },
+ "depression|comments": {
+  "group": "anchor_dx",
+  "role": "state",
+  "downloaded": 16000,
+  "usable_unique": 8001,
+  "authors": 4141,
+  "sampled": 2000
+ },
+ "Anxiety|posts": {
+  "group": "anchor_dx",
+  "role": "state",
+  "downloaded": 9100,
+  "usable_unique": 8034,
+  "authors": 6376,
+  "sampled": 2000
+ },
+ "Anxiety|comments": {
+  "group": "anchor_dx",
+  "role": "state",
+  "downloaded": 15700,
+  "usable_unique": 8014,
+  "authors": 3700,
+  "sampled": 2000
+ },
+ "schizophrenia|posts": {
+  "group": "anchor_dx",
+  "role": "state",
+  "downloaded": 12100,
+  "usable_unique": 7987,
+  "authors": 3613,
+  "sampled": 2000
+ },
+ "schizophrenia|comments": {
+  "group": "anchor_dx",
+  "role": "state",
+  "downloaded": 20400,
+  "usable_unique": 8016,
+  "authors": 1819,
+  "sampled": 2000
+ },
+ "bipolar|posts": {
+  "group": "anchor_dx",
+  "role": "state",
+  "downloaded": 13700,
+  "usable_unique": 7990,
+  "authors": 5154,
+  "sampled": 2000
+ },
+ "bipolar|comments": {
+  "group": "anchor_dx",
+  "role": "state",
+  "downloaded": 17900,
+  "usable_unique": 7997,
+  "authors": 3064,
+  "sampled": 2000
+ },
+ "OCD|posts": {
+  "group": "anchor_dx",
+  "role": "state",
+  "downloaded": 9100,
+  "usable_unique": 8004,
+  "authors": 5529,
+  "sampled": 2000
+ },
+ "OCD|comments": {
+  "group": "anchor_dx",
+  "role": "state",
+  "downloaded": 16800,
+  "usable_unique": 7991,
+  "authors": 3227,
+  "sampled": 2000
+ },
+ "autism|posts": {
+  "group": "anchor_dx",
+  "role": "state",
+  "downloaded": 9300,
+  "usable_unique": 8055,
+  "authors": 5847,
+  "sampled": 2000
+ },
+ "autism|comments": {
+  "group": "anchor_dx",
+  "role": "state",
+  "downloaded": 17900,
+  "usable_unique": 8015,
+  "authors": 3415,
+  "sampled": 2000
+ },
+ "SuicideWatch|posts": {
+  "group": "anchor_dx",
+  "role": "state",
+  "downloaded": 10700,
+  "usable_unique": 8028,
+  "authors": 6225,
+  "sampled": 2000
+ },
+ "SuicideWatch|comments": {
+  "group": "anchor_dx",
+  "role": "state",
+  "downloaded": 19300,
+  "usable_unique": 7985,
+  "authors": 3495,
+  "sampled": 2000
+ },
+ "CasualConversation|posts": {
+  "group": "general",
+  "role": "control",
+  "downloaded": 17400,
+  "usable_unique": 7991,
+  "authors": 5770,
+  "sampled": 2000
+ },
+ "CasualConversation|comments": {
+  "group": "general",
+  "role": "control",
+  "downloaded": 24700,
+  "usable_unique": 8006,
+  "authors": 5206,
+  "sampled": 2000
+ },
+ "offmychest|posts": {
+  "group": "general",
+  "role": "control",
+  "downloaded": 9700,
+  "usable_unique": 7968,
+  "authors": 6724,
+  "sampled": 2000
+ },
+ "offmychest|comments": {
+  "group": "general",
+  "role": "control",
+  "downloaded": 16800,
+  "usable_unique": 8018,
+  "authors": 4609,
+  "sampled": 2000
+ }
+}

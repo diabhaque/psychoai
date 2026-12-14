@@ -1,0 +1,6 @@
+# Cluster only (GPU): extracting hidden states, steering, generating texts. Install on top of requirements.txt.
+torch>=2.3
+transformers>=4.45
+accelerate>=0.33
+huggingface_hub>=0.24
+vllm>=0.6        # only for psy1.defenses generate

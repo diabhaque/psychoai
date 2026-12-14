@@ -1,0 +1,112 @@
+== 1. Text cosine vs genetic correlation (Mantel; null = disorder relabelling) ==
+source                   model    kind     L  map  dis pairs      r      p    rho      p  factor-gap  p   missing
+PGC 2025 (14 disorders)  qwen     both     20 main  14    91   0.48  0.000   0.46  0.000  +0.260 0.0005   
+PGC 2025 (14 disorders)  qwen     both     20 alt   14    91   0.29  0.033   0.30  0.030  +0.222 0.0111   
+Grotzinger 2022 (11)     qwen     both     20 main  11    55   0.30  0.051   0.31  0.049  +nan    nan   
+Grotzinger 2022 (11)     qwen     both     20 alt   11    55   0.27  0.052   0.31  0.039  +nan    nan   
+Lee 2019 (8)             qwen     both     20 main   8    20   0.32  0.076   0.28  0.083  +nan    nan   
+Lee 2019 (8)             qwen     both     20 alt    8    20   0.33  0.073   0.27  0.095  +nan    nan   
+PGC 2025 (14 disorders)  qwen_abl both     20 main  14    91   0.48  0.000   0.46  0.000  +0.262 0.0005   
+PGC 2025 (14 disorders)  qwen_abl both     20 alt   14    91   0.29  0.032   0.30  0.028  +0.226 0.0111   
+Grotzinger 2022 (11)     qwen_abl both     20 main  11    55   0.30  0.048   0.31  0.045  +nan    nan   
+Grotzinger 2022 (11)     qwen_abl both     20 alt   11    55   0.28  0.046   0.31  0.037  +nan    nan   
+Lee 2019 (8)             qwen_abl both     20 main   8    20   0.29  0.101   0.27  0.093  +nan    nan   
+Lee 2019 (8)             qwen_abl both     20 alt    8    20   0.30  0.099   0.25  0.111  +nan    nan   
+PGC 2025 (14 disorders)  qwen     posts    20 main  14    91   0.47  0.000   0.44  0.001  +0.274 0.0003   
+PGC 2025 (14 disorders)  qwen     posts    20 alt   14    91   0.28  0.039   0.29  0.035  +0.228 0.0137   
+Grotzinger 2022 (11)     qwen     posts    20 main  11    55   0.31  0.043   0.33  0.037  +nan    nan   
+Grotzinger 2022 (11)     qwen     posts    20 alt   11    55   0.30  0.040   0.34  0.024  +nan    nan   
+Lee 2019 (8)             qwen     posts    20 main   8    20   0.24  0.151   0.18  0.200  +nan    nan   
+Lee 2019 (8)             qwen     posts    20 alt    8    20   0.26  0.134   0.21  0.156  +nan    nan   
+PGC 2025 (14 disorders)  qwen     comments 20 main  14    91   0.46  0.000   0.46  0.001  +0.254 0.0003   
+PGC 2025 (14 disorders)  qwen     comments 20 alt   14    91   0.29  0.027   0.31  0.020  +0.211 0.0088   
+Grotzinger 2022 (11)     qwen     comments 20 main  11    55   0.28  0.065   0.31  0.045  +nan    nan   
+Grotzinger 2022 (11)     qwen     comments 20 alt   11    55   0.23  0.087   0.29  0.046  +nan    nan   
+Lee 2019 (8)             qwen     comments 20 main   8    20   0.37  0.043   0.30  0.074  +nan    nan   
+Lee 2019 (8)             qwen     comments 20 alt    8    20   0.38  0.041   0.36  0.040  +nan    nan   
+PGC 2025 (14 disorders)  qwen     both     12 main  14    91   0.51  0.000   0.49  0.000  +0.251 0.0004   
+PGC 2025 (14 disorders)  qwen     both     12 alt   14    91   0.31  0.020   0.31  0.021  +0.222 0.0078   
+Grotzinger 2022 (11)     qwen     both     12 main  11    55   0.32  0.038   0.32  0.040  +nan    nan   
+Grotzinger 2022 (11)     qwen     both     12 alt   11    55   0.29  0.043   0.31  0.032  +nan    nan   
+Lee 2019 (8)             qwen     both     12 main   8    20   0.38  0.038   0.20  0.166  +nan    nan   
+Lee 2019 (8)             qwen     both     12 alt    8    20   0.39  0.036   0.23  0.131  +nan    nan   
+PGC 2025 (14 disorders)  qwen     both     24 main  14    91   0.53  0.000   0.49  0.000  +0.275 0.0002   
+PGC 2025 (14 disorders)  qwen     both     24 alt   14    91   0.36  0.008   0.35  0.011  +0.239 0.0023   
+Grotzinger 2022 (11)     qwen     both     24 main  11    55   0.33  0.033   0.34  0.029  +nan    nan   
+Grotzinger 2022 (11)     qwen     both     24 alt   11    55   0.31  0.034   0.32  0.031  +nan    nan   
+Lee 2019 (8)             qwen     both     24 main   8    20   0.49  0.010   0.31  0.066  +nan    nan   
+Lee 2019 (8)             qwen     both     24 alt    8    20   0.49  0.009   0.36  0.040  +nan    nan   
+
+Leave one disorder out (PGC 2025, qwen both L20, main map):
+  without AN   : r = 0.53 (p = 0.001)  rho = 0.51
+  without OCD  : r = 0.45 (p = 0.002)  rho = 0.41
+  without SCZ  : r = 0.48 (p = 0.001)  rho = 0.46
+  without BIP  : r = 0.50 (p = 0.000)  rho = 0.48
+  without ASD  : r = 0.41 (p = 0.001)  rho = 0.40
+  without ADHD : r = 0.54 (p = 0.001)  rho = 0.54
+  without TS   : r = 0.42 (p = 0.003)  rho = 0.38
+  without PTSD : r = 0.52 (p = 0.000)  rho = 0.51
+  without MD   : r = 0.52 (p = 0.000)  rho = 0.50
+  without ANX  : r = 0.47 (p = 0.000)  rho = 0.43
+  without CUD  : r = 0.47 (p = 0.002)  rho = 0.44
+  without AUD  : r = 0.44 (p = 0.001)  rho = 0.45
+  without NIC  : r = 0.48 (p = 0.001)  rho = 0.45
+  without OUD  : r = 0.44 (p = 0.002)  rho = 0.45
+
+Largest disagreements (PGC 2025, qwen both L20; z(text) - z(rg)):
+  ADHD-PTSD  rg +0.74 text +0.16  genes >> text
+  MD-ANX   rg +0.89 text +0.41  genes >> text
+  ADHD-MD    rg +0.60 text +0.14  genes >> text
+  MD-OUD   rg +0.49 text +0.07  genes >> text
+  ASD-NIC   rg +0.25 text -0.20  genes >> text
+  PTSD-MD    rg +0.99 text +0.66  genes >> text
+  AN-NIC   rg +0.11 text +0.40  text >> genes
+  OCD-BIP   rg +0.33 text +0.68  text >> genes
+  CUD-NIC   rg +0.44 text +0.85  text >> genes
+  TS-SCZ   rg +0.09 text +0.47  text >> genes
+  AN-BIP   rg +0.19 text +0.61  text >> genes
+  AN-CUD   rg +0.01 text +0.56  text >> genes
+
+== 2. DSM-5-TR chapter vs HiTOP spectrum, QAP regression of pairwise cosine (5000 node permutations) ==
+qwen both L20 [main] n_subs=41, cross-DSM same-HiTOP pairs=147
+    beta_sameDSM           +0.260  p = 0.0002
+    beta_sameHiTOP         +0.219  p = 0.0002
+    R2_DSM                 +0.138  p = 0.0002
+    R2_HiTOP               +0.153  p = 0.0002
+    R2_both                +0.193  p = 0.0002
+    HiTOP_gap_acrossDSM    +0.215  p = 0.0002
+qwen both L20 [bipolar->internalizing] n_subs=41, cross-DSM same-HiTOP pairs=158
+    beta_sameDSM           +0.223  p = 0.0006
+    beta_sameHiTOP         +0.277  p = 0.0002
+    R2_DSM                 +0.138  p = 0.0002
+    R2_HiTOP               +0.201  p = 0.0002
+    R2_both                +0.231  p = 0.0002
+    HiTOP_gap_acrossDSM    +0.277  p = 0.0002
+qwen both L20 [drop somatic] n_subs=39, cross-DSM same-HiTOP pairs=147
+    beta_sameDSM           +0.258  p = 0.0004
+    beta_sameHiTOP         +0.220  p = 0.0004
+    R2_DSM                 +0.137  p = 0.0002
+    R2_HiTOP               +0.153  p = 0.0002
+    R2_both                +0.194  p = 0.0002
+    HiTOP_gap_acrossDSM    +0.216  p = 0.0010
+qwen_abl both L20 [main] n_subs=41, cross-DSM same-HiTOP pairs=147
+    beta_sameDSM           +0.259  p = 0.0002
+    beta_sameHiTOP         +0.221  p = 0.0002
+    R2_DSM                 +0.139  p = 0.0002
+    R2_HiTOP               +0.156  p = 0.0002
+    R2_both                +0.195  p = 0.0002
+    HiTOP_gap_acrossDSM    +0.217  p = 0.0002
+qwen_abl both L20 [bipolar->internalizing] n_subs=41, cross-DSM same-HiTOP pairs=158
+    beta_sameDSM           +0.221  p = 0.0006
+    beta_sameHiTOP         +0.279  p = 0.0002
+    R2_DSM                 +0.139  p = 0.0002
+    R2_HiTOP               +0.204  p = 0.0002
+    R2_both                +0.234  p = 0.0002
+    HiTOP_gap_acrossDSM    +0.279  p = 0.0002
+qwen_abl both L20 [drop somatic] n_subs=39, cross-DSM same-HiTOP pairs=147
+    beta_sameDSM           +0.257  p = 0.0004
+    beta_sameHiTOP         +0.223  p = 0.0004
+    R2_DSM                 +0.139  p = 0.0002
+    R2_HiTOP               +0.157  p = 0.0002
+    R2_both                +0.198  p = 0.0002
+    HiTOP_gap_acrossDSM    +0.219  p = 0.0006

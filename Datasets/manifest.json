@@ -1,0 +1,54 @@
+{
+  "datasets": {
+    "genetic_rg": {
+      "path": "Datasets/Preprocessed/genetic_rg",
+      "where": "not uploaded",
+      "drive_id": null,
+      "description": "SNP genetic correlations between psychiatric disorders (PGC 2025, Grotzinger 2022), one row per pair."
+    },
+    "genetics_raw": {
+      "path": "Datasets/Raw/genetics",
+      "where": "not uploaded",
+      "drive_id": null,
+      "description": "Supplementary tables (xlsx) of the two Nature papers the genetic correlations come from."
+    },
+    "concept_vectors_v1": {
+      "path": "Datasets/Preprocessed/concept_vectors_v1",
+      "where": "not uploaded",
+      "drive_id": null,
+      "description": "Subreddit concept vectors (Qwen2.5-7B, abliterated, VL) for posts/comments/both at hidden states 12, 20, 24."
+    },
+    "psydef": {
+      "path": "Datasets/Preprocessed/psydef",
+      "where": "not uploaded",
+      "drive_id": null,
+      "description": "PsyDefConv utterances with human DMRS defence levels (validation set for the defence vectors).",
+      "note": "Check the PsyDefConv licence before sharing outside the team."
+    },
+    "reddit_v1": {
+      "path": "Datasets/Preprocessed/reddit_v1",
+      "where": "cluster",
+      "drive_id": null,
+      "description": "Sampled Reddit texts (posts.jsonl, extra.jsonl): max 2,000 per subreddit and kind, max 5 per author.",
+      "note": "Real posts from mental-health communities. On the cluster only for now; share on Drive with named people only."
+    },
+    "defenses_v2": {
+      "path": "Datasets/Preprocessed/defenses_v2",
+      "where": "cluster",
+      "drive_id": null,
+      "description": "Synthetic first-person texts for 27 defence mechanisms and 4 styles (generated with Qwen2.5-7B-Instruct)."
+    },
+    "qwen_states_v1": {
+      "path": "Datasets/Preprocessed/qwen_states_v1",
+      "where": "cluster",
+      "drive_id": null,
+      "description": "Per-text hidden states (5 layers x 3,584 dims per text, fp16). Tens of GB: cluster only."
+    },
+    "reddit_raw": {
+      "path": "Datasets/Raw/reddit",
+      "where": "cluster",
+      "drive_id": null,
+      "description": "Arctic Shift downloads, up to 8,000 usable posts and comments per subreddit. Cluster only."
+    }
+  }
+}

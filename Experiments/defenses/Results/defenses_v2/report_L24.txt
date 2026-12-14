@@ -1,0 +1,100 @@
+[defenses_v2] Defence / style vectors, Qwen2.5-7B-Instruct, hidden state 24. Stories per construct: min 240, max 240; neutral texts 628; neutral PCs removed: 11.
+Split halves (even vs odd topics): own cosine median 0.91 (min 0.65, denial); own construct nearest for 31/31.
+DMRS hierarchy in the vectors: Spearman(|level difference|, cosine) = -0.345 over 351 pairs (negative = closer levels are more similar); permutation p = 0.0000.
+
+== Groups (mean over the group's 'state' subreddits): top 6 constructs | maturity index (mean level-7 - mean levels 1-3)
+gangstalking     -0.14 | omnipotence +0.37, intellectualization +0.31, humor +0.16, autistic fantasy +0.15, idealization +0.15, dissociation +0.13
+eating_disorder  -0.02 | somatization +0.19, self-blame +0.17, self-assertion +0.16, help-rejecting complaining +0.14, acting out +0.14, displacement +0.12
+bpd_selfharm     -0.12 | acting out +0.27, self-assertion +0.26, splitting +0.25, displacement +0.25, self-blame +0.23, projective identification +0.22
+gender           -0.06 | splitting +0.12, devaluation +0.11, projection +0.10, projective identification +0.10, self-assertion +0.08, displacement +0.07
+cannabis         +0.08 | rationalization +0.16, suppression +0.15, anticipation +0.15, denial +0.14, humor +0.13, affiliation +0.11
+meth             -0.12 | devaluation +0.26, acting out +0.19, help-rejecting complaining +0.17, humor +0.17, reaction formation +0.16, passive aggression +0.13
+morgellons       +0.01 | somatization +0.17, alexithymia +0.16, isolation of affect +0.12, intellectualization +0.10, humor +0.10, repression +0.07
+somatic          +0.11 | somatization +0.22, anticipation +0.15, affiliation +0.14, suppression +0.11, alexithymia +0.11, isolation of affect +0.10
+conspiracy       -0.14 | omnipotence +0.38, intellectualization +0.30, humor +0.28, idealization +0.16, externalizing blame +0.13, projection +0.10
+new_age          +0.13 | intellectualization +0.24, omnipotence +0.15, sublimation +0.15, idealization +0.15, repression +0.12, altruism +0.11
+adhd             +0.09 | anticipation +0.19, passive aggression +0.19, sublimation +0.18, suppression +0.16, rationalization +0.09, affiliation +0.08
+ptsd             -0.07 | splitting +0.22, acting out +0.22, projective identification +0.18, displacement +0.18, self-assertion +0.15, projection +0.14
+anchor_dx        -0.05 | self-observation +0.18, self-blame +0.17, self-assertion +0.15, splitting +0.14, somatization +0.14, dissociation +0.11
+
+== Subreddits by maturity index
+  CPTSDNextSteps         ptsd             +0.29
+  Reiki                  new_age          +0.27
+  cfs                    somatic          +0.17
+  Petioles               cannabis         +0.17
+  energy_work            new_age          +0.16
+  herbalism              new_age          +0.16
+  leaves                 cannabis         +0.16
+  Fibromyalgia           somatic          +0.13
+  rheumatoid             somatic          +0.13
+  ADHD_Programmers       adhd             +0.13
+  Lyme                   morgellons       +0.11
+  loseit                 eating_disorder  +0.11
+  fuckeatingdisorders    eating_disorder  +0.11
+  REDDITORSINRECOVERY    meth             +0.11
+  homeopathy             new_age          +0.11
+  Anxiety                anchor_dx        +0.10
+  adhd_college           adhd             +0.10
+  Crystals               new_age          +0.09
+  ADHD                   adhd             +0.09
+  astrology              new_age          +0.08
+  eczema                 morgellons       +0.08
+  astronomy              new_age          +0.08
+  bipolar                anchor_dx        +0.07
+  microgrowery           cannabis         +0.07
+  adhdwomen              adhd             +0.06
+  BingeEatingDisorder    eating_disorder  +0.06
+  spirituality           new_age          +0.06
+  glutenfree             somatic          +0.04
+  veterans               ptsd             +0.03
+  EatingDisorders        eating_disorder  +0.02
+  Celiac                 somatic          +0.02
+  ptsd                   ptsd             +0.02
+  trees                  cannabis         +0.01
+  scabies                morgellons       -0.00
+  OCD                    anchor_dx        -0.03
+  CasualConversation     general          -0.03
+  NonBinary              gender           -0.03
+  ftm                    gender           -0.03
+  AnorexiaNervosa        eating_disorder  -0.04
+  asktransgender         gender           -0.05
+  MtF                    gender           -0.05
+  detrans                gender           -0.06
+  targetedenergyweapons  gangstalking     -0.06
+  EDAnonymous            eating_disorder  -0.07
+  schizophrenia          anchor_dx        -0.07
+  GenderDysphoria        gender           -0.08
+  greatawakening         conspiracy       -0.09
+  CPTSD                  ptsd             -0.09
+  Morgellons             morgellons       -0.09
+  BPD                    bpd_selfharm     -0.09
+  proED                  eating_disorder  -0.10
+  transgender            gender           -0.10
+  TargetedIndividuals    gangstalking     -0.11
+  depression             anchor_dx        -0.11
+  skeptic                conspiracy       -0.11
+  meth                   meth             -0.12
+  selfharm               bpd_selfharm     -0.14
+  rapecounseling         ptsd             -0.15
+  OTIR                   gangstalking     -0.15
+  conspiracy             conspiracy       -0.15
+  autism                 anchor_dx        -0.16
+  conspiracytheories     conspiracy       -0.17
+  sexualassault          ptsd             -0.18
+  SuicideWatch           anchor_dx        -0.18
+  BPDlovedones           bpd_selfharm     -0.23
+  QAnonCasualties        conspiracy       -0.23
+  offmychest             general          -0.23
+  Gangstalking           gangstalking     -0.26
+
+== PsyDefConv (human DMRS levels 1-7; scores = cosine of the centred utterance state with each vector)
+utterances >= 0 words: n = 1930, level counts [136, 77, 124, 105, 61, 216, 1211]
+   Spearman(maturity, level) = +0.328 (label-shuffle p = 0.0000; defence-to-level shuffle p = 0.0070); length-partialled +0.190; within length tertiles +0.305, +0.326, +0.428
+   AUC level 7 vs levels 1-3: maturity 0.75, length-partialled 0.64, length alone 0.35
+   one-vs-rest AUC per level (mean cosine with that level's defences): L1 0.64, L2 0.71, L3 0.47, L4 0.66, L5 0.54, L6 0.52, L7 0.71
+utterances >= 20 words: n = 852, level counts [79, 44, 77, 58, 16, 121, 457]
+   Spearman(maturity, level) = +0.357 (label-shuffle p = 0.0000; defence-to-level shuffle p = 0.0055); length-partialled +0.355; within length tertiles +0.298, +0.366, +0.446
+   AUC level 7 vs levels 1-3: maturity 0.74, length-partialled 0.74, length alone 0.42
+   one-vs-rest AUC per level (mean cosine with that level's defences): L1 0.62, L2 0.69, L3 0.50, L4 0.67, L5 0.34, L6 0.59, L7 0.72
+
+Agreement with v1 (same subreddits x constructs): r = 0.91; per construct median r = 0.96

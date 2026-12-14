@@ -1,0 +1,33 @@
+construct                    level  texts  refusal  names  short  degen  clean selected
+affiliation                      7    301     0.0%   2.0%   0.3%   0.0%    294      200
+altruism                         7    296     0.0%   0.7%   1.7%   0.0%    289      200
+anticipation                     7    296     2.7%   4.7%   0.7%   0.0%    272      200
+humor                            7    297     0.0%  12.1%   0.3%   0.0%    260      200
+self-assertion                   7    296     2.0%   1.4%   1.4%   0.0%    282      200
+self-observation                 7    298     0.0%   2.3%   0.3%   0.3%    290      200
+sublimation                      7    300     0.3%   2.7%   0.7%   0.3%    289      200
+suppression                      7    300     0.0%   0.3%   7.0%   0.0%    278      200
+isolation of affect              6    299     0.0%   0.7%   2.7%   0.0%    289      200
+intellectualization              6    296     0.0%   3.4%   3.4%   0.0%    276      200
+undoing                          6    299     0.0%   1.3%   3.0%   0.0%    286      200
+repression                       5    296     0.7%   0.0%   0.3%   0.0%    293      200
+dissociation                     5    299     0.0%   0.3%   1.7%   0.3%    293      200
+reaction formation               5    297     0.0%   0.0%   2.7%   0.0%    289      200
+displacement                     5    296     0.0%   0.7%   3.4%   0.0%    284      200
+idealization                     4    294     0.0%   0.0%   3.4%   0.0%    284      200
+devaluation                      4    299     0.0%   1.0%   5.0%   0.0%    281      200
+omnipotence                      4    295     0.7%   0.3%   1.7%   0.3%    287      200
+denial                           3    299     0.0%   0.7%   2.3%   0.0%    290      200
+projection                       3    296     0.3%   8.4%   2.7%   0.0%    263      200
+rationalization                  3    295     0.7%   3.1%   8.1%   0.0%    261      200
+autistic fantasy                 3    299     0.0%   0.0%   4.7%   0.0%    285      200
+splitting                        2    300     0.7%   1.7%   1.0%   0.0%    290      200
+projective identification        2    295     0.3%   1.4%   2.7%   0.0%    282      200
+acting out                       1    287     0.7%   0.3%   1.4%   0.3%    279      200
+passive aggression               1    300     2.0%   1.3%   4.7%   0.0%    278      200
+help-rejecting complaining       1    297     8.4%   0.3%   3.7%   0.0%    260      200
+alexithymia                  style    295     0.0%   0.3%   3.1%   0.3%    284      200
+somatization                 style    295     0.7%   0.0%   1.4%   0.0%    289      200
+externalizing blame          style    298     1.3%   0.3%  12.1%   0.0%    258      200
+self-blame                   style    300     2.0%   1.3%   9.0%   0.3%    264      200
+neutral                          -   1034     0.0%   0.0%  35.8%   0.6%    661      661

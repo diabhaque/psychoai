@@ -1,0 +1,18 @@
+# data never goes in git: only READMEs, the manifest and small count tables
+/Datasets/**
+!/Datasets/**/
+!/Datasets/**/README.md
+!/Datasets/manifest.json
+!/Datasets/Preprocessed/reddit_v1/SUBREDDITS.md
+!/Datasets/Preprocessed/reddit_v1/prepare_counts.json
+/dist/
+/logs/*
+!/logs/.gitkeep
+/pkgs/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+.env

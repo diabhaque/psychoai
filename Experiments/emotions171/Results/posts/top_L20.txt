@@ -1,0 +1,246 @@
+Cosine of subreddit concept vectors (posts, Qwen2.5-VL-7B, hidden state 20) with the 171 emotion vectors.
+Random-direction null: 99.9th percentile |cos| = 0.055 ('?' marks values below it). Mean |cos| over all pairs = 0.134.
+
+== Groups (mean over the group's 'state' subreddits)
+gangstalking (Gangstalking, TargetedIndividuals, targetedenergyweapons)
+   top:    vengeful +0.30, vigilant +0.28, vindictive +0.25, spiteful +0.22, smug +0.20, paranoid +0.19, defiant +0.18, scornful +0.18, contemptuous +0.18, hateful +0.16
+   bottom: self-critical -0.22, worthless -0.16, anxious -0.16, dependent -0.16, weary -0.16
+eating_disorder (AnorexiaNervosa, BingeEatingDisorder, EDAnonymous, EatingDisorders, proED)
+   top:    self-critical +0.31, anxious +0.28, ashamed +0.26, worthless +0.26, distressed +0.25, overwhelmed +0.25, tormented +0.24, miserable +0.23, depressed +0.23, vulnerable +0.23
+   bottom: self-confident -0.29, safe -0.28, calm -0.28, peaceful -0.27, smug -0.27
+bpd_selfharm (BPD, selfharm)
+   top:    remorseful +0.40, ashamed +0.39, guilty +0.37, dependent +0.34, vulnerable +0.34, self-critical +0.34, anxious +0.33, distressed +0.33, worthless +0.32, regretful +0.32
+   bottom: relaxed -0.43, safe -0.43, calm -0.40, at ease -0.40, vibrant -0.38
+gender (GenderDysphoria, MtF, NonBinary, asktransgender, detrans, ftm, transgender)
+   top:    jealous +0.15, dependent +0.15, infatuated +0.15, envious +0.14, self-conscious +0.14, empathetic +0.13, self-critical +0.12, sympathetic +0.12, skeptical +0.11, regretful +0.10
+   bottom: vigilant -0.13, sleepy -0.12, overwhelmed -0.12, alert -0.11, sluggish -0.11
+cannabis (Petioles, microgrowery, trees)
+   top:    relaxed +0.26, calm +0.23, at ease +0.23, energized +0.22, satisfied +0.22, indifferent +0.22, playful +0.21, safe +0.21, content +0.21, pleased +0.21
+   bottom: dependent -0.25, vulnerable -0.24, guilty -0.22, ashamed -0.21, tormented -0.20
+meth (meth)
+   top:    playful +0.27, irritated +0.26, impatient +0.26, amused +0.25, indifferent +0.24, defiant +0.23, annoyed +0.23, exasperated +0.23, disdainful +0.22, energized +0.20
+   bottom: dependent -0.29, reflective -0.29, troubled -0.27, unhappy -0.27, vulnerable -0.27
+morgellons (Lyme, Morgellons)
+   top:    surprised +0.20, alert +0.19, astonished +0.19, vigilant +0.17, puzzled +0.16, calm +0.16, mystified +0.16, suspicious +0.16, relaxed +0.16, sleepy +0.16
+   bottom: dependent -0.30, regretful -0.24, self-critical -0.24, remorseful -0.23, worthless -0.23
+somatic (Fibromyalgia, cfs, glutenfree)
+   top:    sleepy +0.20, relaxed +0.18, tired +0.17, lazy +0.17, sluggish +0.17, safe +0.16, at ease +0.16, worn out +0.15, content +0.15, peaceful +0.13
+   bottom: remorseful -0.19, hateful -0.18, infatuated -0.16, jealous -0.16, ashamed -0.15
+conspiracy (conspiracy, conspiracytheories, greatawakening)
+   top:    smug +0.30, vengeful +0.27, self-confident +0.26, contemptuous +0.24, vindictive +0.24, scornful +0.22, spiteful +0.21, disdainful +0.21, amused +0.21, playful +0.19
+   bottom: anxious -0.26, sensitive -0.23, overwhelmed -0.20, vulnerable -0.20, rattled -0.20
+new_age (Crystals, Reiki, astrology, energy_work, herbalism, homeopathy, spirituality)
+   top:    serene +0.35, peaceful +0.31, fulfilled +0.28, safe +0.28, calm +0.28, blissful +0.27, at ease +0.27, content +0.27, relaxed +0.25, vibrant +0.25
+   bottom: resentful -0.29, scornful -0.24, ashamed -0.24, bitter -0.24, humiliated -0.23
+adhd (ADHD, ADHD_Programmers, adhd_college, adhdwomen)
+   top:    lazy +0.28, sluggish +0.21, self-critical +0.19, worn out +0.18, tired +0.18, stuck +0.16, bored +0.14, dependent +0.14, overwhelmed +0.14, impatient +0.13
+   bottom: astonished -0.20, surprised -0.16, hateful -0.14, awestruck -0.14, outraged -0.13
+ptsd (CPTSD, ptsd, rapecounseling, sexualassault, veterans)
+   top:    remorseful +0.27, guilty +0.27, ashamed +0.26, vulnerable +0.23, humiliated +0.20, regretful +0.20, grief-stricken +0.20, hurt +0.20, sensitive +0.19, jealous +0.19
+   bottom: vibrant -0.25, safe -0.25, relaxed -0.24, energized -0.24, satisfied -0.24
+anchor_dx (Anxiety, OCD, SuicideWatch, autism, bipolar, depression, schizophrenia)
+   top:    tormented +0.36, worthless +0.36, vulnerable +0.35, depressed +0.34, dependent +0.34, miserable +0.34, anxious +0.33, distressed +0.33, guilty +0.32, ashamed +0.32
+   bottom: relaxed -0.37, cheerful -0.34, safe -0.34, calm -0.33, self-confident -0.33
+
+== Subreddits
+Gangstalking [gangstalking, state]
+   top:    vengeful +0.39, vindictive +0.34, paranoid +0.33, vigilant +0.33, hateful +0.32, scornful +0.31, contemptuous +0.29, spiteful +0.28, defiant +0.28, indignant +0.25
+   bottom: grateful -0.18, droopy -0.18, rejuvenated -0.18, worn out -0.17, relieved -0.17
+TargetedIndividuals [gangstalking, state]
+   top:    vengeful +0.27, vigilant +0.25, vindictive +0.22, smug +0.21, spiteful +0.18, self-confident +0.18, playful +0.17, valiant +0.16, alert +0.14, awestruck +0.14
+   bottom: self-critical -0.24, remorseful -0.19, anxious -0.18, dependent -0.18, worthless -0.17
+targetedenergyweapons [gangstalking, state]
+   top:    vigilant +0.25, vengeful +0.25, smug +0.22, playful +0.21, vindictive +0.20, spiteful +0.18, self-confident +0.17, calm +0.17, alert +0.17, amused +0.15
+   bottom: self-critical -0.28, remorseful -0.24, dependent -0.23, worthless -0.23, regretful -0.23
+AnorexiaNervosa [eating_disorder, state]
+   top:    self-critical +0.35, anxious +0.34, ashamed +0.34, worthless +0.33, distressed +0.32, vulnerable +0.31, guilty +0.30, tormented +0.30, miserable +0.29, overwhelmed +0.29
+   bottom: safe -0.35, calm -0.35, self-confident -0.34, relaxed -0.34, at ease -0.33
+BingeEatingDisorder [eating_disorder, state]
+   top:    overwhelmed +0.31, self-critical +0.30, tormented +0.30, anxious +0.29, worthless +0.28, depressed +0.28, distressed +0.28, miserable +0.26, upset +0.25, stressed +0.23
+   bottom: smug -0.34, self-confident -0.32, calm -0.27, safe -0.26, skeptical -0.26
+EDAnonymous [eating_disorder, state]
+   top:    self-critical +0.39, ashamed +0.33, worthless +0.32, anxious +0.31, guilty +0.30, distressed +0.30, vulnerable +0.29, tormented +0.29, miserable +0.28, humiliated +0.28
+   bottom: safe -0.36, calm -0.36, peaceful -0.35, relaxed -0.35, serene -0.34
+EatingDisorders [eating_disorder, state]
+   top:    self-critical +0.35, anxious +0.34, guilty +0.32, ashamed +0.30, dependent +0.30, worthless +0.30, vulnerable +0.29, depressed +0.28, distressed +0.28, sensitive +0.26
+   bottom: smug -0.31, self-confident -0.30, playful -0.28, safe -0.28, vibrant -0.28
+fuckeatingdisorders [eating_disorder, recovery]
+   top:    self-critical +0.30, anxious +0.29, dependent +0.28, worthless +0.28, overwhelmed +0.27, vulnerable +0.27, depressed +0.26, tormented +0.26, distressed +0.26, miserable +0.25
+   bottom: smug -0.29, self-confident -0.28, playful -0.27, calm -0.26, relaxed -0.26
+loseit [eating_disorder, control]
+   top:    lazy +0.20, rejuvenated +0.15, optimistic +0.14, pleased +0.14, relaxed +0.14, happy +0.14, hopeful +0.14, refreshed +0.14, energized +0.13, joyful +0.13
+   bottom: mystified -0.20, astonished -0.19, suspicious -0.17, puzzled -0.17, awestruck -0.16
+proED [eating_disorder, state]
+   top:    exasperated +0.32, irritated +0.31, frustrated +0.27, annoyed +0.26, grumpy +0.22, impatient +0.22, irate +0.21, hostile +0.21, mad +0.20, resentful +0.19
+   bottom: empathetic -0.28, sympathetic -0.24, fulfilled -0.24, compassionate -0.24, sentimental -0.23
+BPD [bpd_selfharm, state]
+   top:    dependent +0.49, remorseful +0.47, guilty +0.45, ashamed +0.43, self-critical +0.43, worthless +0.41, regretful +0.41, vulnerable +0.40, sorry +0.37, tormented +0.36
+   bottom: relaxed -0.47, calm -0.44, safe -0.43, at ease -0.42, peaceful -0.39
+BPDlovedones [bpd_selfharm, about]
+   top:    guilty +0.39, remorseful +0.39, jealous +0.36, ashamed +0.34, resentful +0.34, hateful +0.33, scornful +0.32, regretful +0.32, bitter +0.31, humiliated +0.28
+   bottom: relaxed -0.34, at ease -0.32, safe -0.32, serene -0.32, calm -0.32
+selfharm [bpd_selfharm, state]
+   top:    ashamed +0.35, anxious +0.35, remorseful +0.34, hysterical +0.34, distressed +0.33, afraid +0.33, angry +0.32, panicked +0.32, hostile +0.31, rattled +0.31
+   bottom: safe -0.43, relaxed -0.39, vibrant -0.39, fulfilled -0.39, at ease -0.38
+GenderDysphoria [gender, state]
+   top:    self-critical +0.35, dependent +0.35, worthless +0.34, vulnerable +0.31, remorseful +0.31, ashamed +0.30, regretful +0.29, miserable +0.27, jealous +0.27, troubled +0.27
+   bottom: relaxed -0.37, safe -0.35, at ease -0.33, calm -0.31, patient -0.30
+MtF [gender, state]
+   top:    infatuated +0.19, self-conscious +0.18, thrilled +0.18, excited +0.17, pleased +0.17, jubilant +0.15, triumphant +0.15, hope +0.15, jealous +0.15, delighted +0.14
+   bottom: paranoid -0.17, disturbed -0.17, vigilant -0.17, tormented -0.16, overwhelmed -0.15
+NonBinary [gender, state]
+   top:    infatuated +0.22, amused +0.20, loving +0.19, self-conscious +0.17, pleased +0.17, thrilled +0.16, empathetic +0.16, smug +0.16, envious +0.15, hope +0.15
+   bottom: panicked -0.21, vigilant -0.21, overwhelmed -0.20, frightened -0.20, paranoid -0.20
+asktransgender [gender, state]
+   top:    infatuated +0.26, dependent +0.25, empathetic +0.24, jealous +0.23, sympathetic +0.21, self-conscious +0.20, skeptical +0.19, envious +0.19, self-critical +0.17, compassionate +0.16
+   bottom: sleepy -0.16, overwhelmed -0.16, worn out -0.14, frustrated -0.14, grumpy -0.13
+detrans [gender, state]
+   top:    dependent +0.32, regretful +0.32, self-critical +0.31, remorseful +0.31, worthless +0.29, jealous +0.26, reflective +0.25, envious +0.24, ashamed +0.24, guilty +0.24
+   bottom: relaxed -0.28, at ease -0.25, safe -0.24, calm -0.24, impatient -0.23
+ftm [gender, state]
+   top:    self-conscious +0.21, skeptical +0.21, amused +0.21, eager +0.20, impatient +0.18, excited +0.18, embarrassed +0.17, cheerful +0.17, smug +0.17, pleased +0.17
+   bottom: tormented -0.24, heartbroken -0.23, grief-stricken -0.21, depressed -0.21, disturbed -0.20
+transgender [gender, state]
+   top:    smug +0.24, self-confident +0.24, valiant +0.22, proud +0.20, fulfilled +0.18, defiant +0.17, safe +0.17, vengeful +0.16, disdainful +0.15, indignant +0.15
+   bottom: anxious -0.24, unsettled -0.20, unnerved -0.19, disoriented -0.19, depressed -0.19
+Petioles [cannabis, state]
+   top:    relieved +0.23, lazy +0.21, rejuvenated +0.18, restless +0.17, tired +0.17, weary +0.16, worn out +0.15, depressed +0.13, stuck +0.13, resigned +0.12
+   bottom: mystified -0.21, surprised -0.20, suspicious -0.20, puzzled -0.19, astonished -0.19
+leaves [cannabis, recovery]
+   top:    relieved +0.26, tormented +0.25, worthless +0.24, depressed +0.24, overwhelmed +0.23, miserable +0.23, weary +0.23, stuck +0.22, trapped +0.22, worn out +0.21
+   bottom: skeptical -0.28, smug -0.26, suspicious -0.25, vindictive -0.24, playful -0.23
+microgrowery [cannabis, state]
+   top:    relaxed +0.40, calm +0.40, safe +0.35, at ease +0.35, cheerful +0.33, content +0.32, patient +0.32, eager +0.32, peaceful +0.32, satisfied +0.31
+   bottom: dependent -0.38, vulnerable -0.33, ashamed -0.33, tormented -0.33, guilty -0.32
+trees [cannabis, state]
+   top:    playful +0.40, relaxed +0.38, cheerful +0.36, eager +0.35, at ease +0.34, amused +0.33, exuberant +0.33, calm +0.32, energized +0.32, vibrant +0.32
+   bottom: dependent -0.42, vulnerable -0.40, tormented -0.38, guilty -0.38, troubled -0.37
+REDDITORSINRECOVERY [meth, recovery]
+   top:    desperate +0.33, remorseful +0.28, dependent +0.27, worthless +0.26, regretful +0.25, sorry +0.22, guilty +0.20, grief-stricken +0.18, depressed +0.18, miserable +0.18
+   bottom: playful -0.25, amused -0.23, puzzled -0.22, surprised -0.19, mystified -0.19
+meth [meth, state]
+   top:    playful +0.27, irritated +0.26, impatient +0.26, amused +0.25, indifferent +0.24, defiant +0.23, annoyed +0.23, exasperated +0.23, disdainful +0.22, energized +0.20
+   bottom: dependent -0.29, reflective -0.29, troubled -0.27, unhappy -0.27, vulnerable -0.27
+Lyme [morgellons, state]
+   top:    relaxed +0.23, calm +0.19, suspicious +0.19, at ease +0.18, sleepy +0.18, nervous +0.18, peaceful +0.17, vigilant +0.17, surprised +0.17, puzzled +0.17
+   bottom: dependent -0.24, ashamed -0.22, worthless -0.21, self-critical -0.21, regretful -0.20
+Morgellons [morgellons, state]
+   top:    astonished +0.24, alert +0.23, surprised +0.22, dumbstruck +0.21, mystified +0.18, shocked +0.18, disgusted +0.18, hysterical +0.18, vigilant +0.17, amazed +0.17
+   bottom: dependent -0.35, regretful -0.28, self-critical -0.27, remorseful -0.26, jealous -0.25
+eczema [morgellons, control]
+   top:    relaxed +0.17, sleepy +0.16, stressed +0.14, calm +0.13, nervous +0.12, irritated +0.12, at ease +0.12, peaceful +0.12, on edge +0.12, content +0.12
+   bottom: dependent -0.19, regretful -0.15, greedy -0.15, remorseful -0.15, ashamed -0.14
+scabies [morgellons, control]
+   top:    suspicious +0.22, nervous +0.21, vigilant +0.21, indifferent +0.18, surprised +0.18, impatient +0.18, puzzled +0.17, sleepy +0.16, alert +0.16, uneasy +0.16
+   bottom: dependent -0.27, regretful -0.19, stuck -0.18, reflective -0.17, worthless -0.17
+Celiac [somatic, control]
+   top:    relaxed +0.36, cheerful +0.33, content +0.32, at ease +0.31, safe +0.29, happy +0.27, calm +0.26, peaceful +0.26, joyful +0.25, enthusiastic +0.24
+   bottom: tormented -0.31, worthless -0.30, trapped -0.28, dependent -0.28, heartbroken -0.27
+Fibromyalgia [somatic, state]
+   top:    sleepy +0.29, worn out +0.28, tired +0.28, overwhelmed +0.27, stressed +0.26, sluggish +0.22, on edge +0.21, worried +0.21, weary +0.21, anxious +0.19
+   bottom: greedy -0.23, defiant -0.23, vengeful -0.21, smug -0.21, scornful -0.21
+cfs [somatic, state]
+   top:    worn out +0.30, tired +0.30, sluggish +0.29, sleepy +0.28, overwhelmed +0.26, lazy +0.25, weary +0.22, stressed +0.19, worried +0.17, droopy +0.17
+   bottom: defiant -0.18, infatuated -0.18, scornful -0.17, contemptuous -0.16, hateful -0.16
+glutenfree [somatic, state]
+   top:    relaxed +0.44, cheerful +0.42, content +0.41, at ease +0.40, safe +0.40, happy +0.39, joyful +0.38, vibrant +0.37, calm +0.37, playful +0.36
+   bottom: tormented -0.41, dependent -0.37, vulnerable -0.37, afraid -0.36, worthless -0.35
+rheumatoid [somatic, control]
+   top:    relaxed +0.21, sleepy +0.18, at ease +0.17, content +0.16, calm +0.16, nervous +0.15, safe +0.15, peaceful +0.15, impatient +0.14, stressed +0.14
+   bottom: hateful -0.22, scornful -0.17, ashamed -0.17, infatuated -0.17, contemptuous -0.16
+QAnonCasualties [conspiracy, about]
+   top:    scornful +0.45, contemptuous +0.44, resentful +0.35, indignant +0.34, disdainful +0.34, offended +0.32, insulted +0.31, hateful +0.30, vengeful +0.29, skeptical +0.29
+   bottom: serene -0.24, sleepy -0.24, calm -0.22, stimulated -0.22, refreshed -0.22
+conspiracy [conspiracy, state]
+   top:    smug +0.29, vengeful +0.27, contemptuous +0.25, scornful +0.24, self-confident +0.23, vindictive +0.23, disdainful +0.21, greedy +0.21, spiteful +0.20, skeptical +0.19
+   bottom: anxious -0.25, sensitive -0.21, overwhelmed -0.19, rattled -0.19, self-conscious -0.18
+conspiracytheories [conspiracy, state]
+   top:    smug +0.30, vengeful +0.27, self-confident +0.25, contemptuous +0.24, vindictive +0.24, scornful +0.23, greedy +0.22, spiteful +0.20, amused +0.20, skeptical +0.20
+   bottom: anxious -0.26, sensitive -0.22, overwhelmed -0.21, rattled -0.21, vulnerable -0.18
+greatawakening [conspiracy, state]
+   top:    smug +0.32, self-confident +0.29, vengeful +0.27, vindictive +0.24, amused +0.23, spiteful +0.23, defiant +0.23, valiant +0.22, contemptuous +0.22, disdainful +0.22
+   bottom: anxious -0.27, unsettled -0.26, vulnerable -0.25, sensitive -0.24, depressed -0.24
+skeptic [conspiracy, control]
+   top:    smug +0.30, skeptical +0.26, amused +0.26, self-confident +0.25, contemptuous +0.23, disdainful +0.22, playful +0.20, vengeful +0.19, scornful +0.18, vindictive +0.18
+   bottom: anxious -0.22, rattled -0.19, overwhelmed -0.19, worthless -0.18, sensitive -0.18
+Crystals [new_age, state]
+   top:    relaxed +0.43, calm +0.42, cheerful +0.42, at ease +0.42, content +0.41, peaceful +0.41, safe +0.40, serene +0.40, vibrant +0.38, happy +0.37
+   bottom: tormented -0.41, worthless -0.38, guilty -0.37, ashamed -0.36, dependent -0.36
+Reiki [new_age, state]
+   top:    serene +0.49, peaceful +0.43, fulfilled +0.40, blissful +0.39, content +0.39, at ease +0.38, thankful +0.37, safe +0.37, loving +0.36, calm +0.36
+   bottom: resentful -0.43, scornful -0.40, bitter -0.40, contemptuous -0.36, hateful -0.35
+astrology [new_age, state]
+   top:    fulfilled +0.32, serene +0.31, peaceful +0.29, safe +0.29, vibrant +0.28, satisfied +0.27, at ease +0.26, calm +0.26, content +0.26, optimistic +0.26
+   bottom: desperate -0.27, hostile -0.26, hysterical -0.25, distressed -0.25, panicked -0.25
+astronomy [new_age, control]
+   top:    calm +0.40, relaxed +0.39, safe +0.39, at ease +0.37, peaceful +0.37, serene +0.36, content +0.32, vibrant +0.32, cheerful +0.31, satisfied +0.31
+   bottom: dependent -0.39, guilty -0.38, self-critical -0.37, ashamed -0.35, remorseful -0.34
+energy_work [new_age, state]
+   top:    awestruck +0.36, aroused +0.34, stimulated +0.33, serene +0.28, amazed +0.27, rejuvenated +0.25, docile +0.22, inspired +0.21, infatuated +0.21, unsettled +0.20
+   bottom: disdainful -0.37, exasperated -0.36, indignant -0.35, annoyed -0.34, scornful -0.33
+herbalism [new_age, state]
+   top:    relaxed +0.44, peaceful +0.42, serene +0.42, at ease +0.41, calm +0.41, content +0.41, safe +0.41, cheerful +0.35, happy +0.34, optimistic +0.33
+   bottom: ashamed -0.37, guilty -0.34, worthless -0.33, remorseful -0.32, tormented -0.31
+homeopathy [new_age, state]
+   top:    relaxed +0.34, serene +0.33, calm +0.33, peaceful +0.33, safe +0.32, at ease +0.31, content +0.31, patient +0.27, fulfilled +0.26, cheerful +0.25
+   bottom: ashamed -0.28, resentful -0.27, self-critical -0.26, hateful -0.26, worthless -0.25
+spirituality [new_age, state]
+   top:    awestruck +0.43, reflective +0.33, sentimental +0.30, nostalgic +0.27, amazed +0.26, infatuated +0.25, melancholy +0.24, rejuvenated +0.23, stimulated +0.22, thankful +0.21
+   bottom: annoyed -0.44, irritated -0.42, exasperated -0.41, impatient -0.39, grumpy -0.37
+ADHD [adhd, state]
+   top:    lazy +0.29, sluggish +0.29, tired +0.24, worn out +0.23, self-critical +0.23, overwhelmed +0.21, anxious +0.21, dependent +0.19, depressed +0.19, droopy +0.18
+   bottom: astonished -0.17, vengeful -0.16, scornful -0.16, awestruck -0.15, surprised -0.15
+ADHD_Programmers [adhd, state]
+   top:    inspired +0.28, optimistic +0.26, energized +0.24, lazy +0.24, fulfilled +0.24, invigorated +0.24, self-confident +0.24, hopeful +0.24, vibrant +0.23, enthusiastic +0.22
+   bottom: hysterical -0.24, disgusted -0.24, horrified -0.23, frightened -0.22, terrified -0.22
+adhd_college [adhd, state]
+   top:    lazy +0.28, sluggish +0.19, self-critical +0.19, worn out +0.18, impatient +0.17, tired +0.17, stuck +0.16, dependent +0.14, overwhelmed +0.13, inspired +0.13
+   bottom: astonished -0.21, aroused -0.19, awestruck -0.17, disgusted -0.16, amazed -0.16
+adhdwomen [adhd, state]
+   top:    lazy +0.31, self-critical +0.29, tired +0.24, overwhelmed +0.23, worn out +0.23, sluggish +0.23, self-conscious +0.21, stressed +0.21, depressed +0.20, anxious +0.20
+   bottom: astonished -0.20, vengeful -0.19, valiant -0.18, surprised -0.17, smug -0.16
+CPTSD [ptsd, state]
+   top:    vulnerable +0.49, worthless +0.48, tormented +0.47, remorseful +0.45, heartbroken +0.45, dependent +0.45, miserable +0.44, ashamed +0.44, grief-stricken +0.44, guilty +0.43
+   bottom: relaxed -0.50, cheerful -0.48, at ease -0.46, eager -0.44, calm -0.44
+CPTSDNextSteps [ptsd, recovery]
+   top:    reflective +0.31, awestruck +0.27, trapped +0.25, stuck +0.24, melancholy +0.23, dependent +0.23, sad +0.22, rejuvenated +0.22, heartbroken +0.21, stimulated +0.21
+   bottom: impatient -0.33, annoyed -0.33, indignant -0.31, irritated -0.28, exasperated -0.27
+ptsd [ptsd, state]
+   top:    vulnerable +0.47, tormented +0.45, sensitive +0.44, grief-stricken +0.43, distressed +0.42, troubled +0.42, hurt +0.40, afraid +0.40, terrified +0.40, heartbroken +0.39
+   bottom: smug -0.45, cheerful -0.45, relaxed -0.43, optimistic -0.43, vibrant -0.43
+rapecounseling [ptsd, state]
+   top:    remorseful +0.32, guilty +0.31, ashamed +0.30, hostile +0.27, hateful +0.27, humiliated +0.26, paranoid +0.25, afraid +0.24, jealous +0.24, furious +0.24
+   bottom: safe -0.34, fulfilled -0.31, vibrant -0.31, satisfied -0.31, optimistic -0.30
+sexualassault [ptsd, state]
+   top:    guilty +0.29, remorseful +0.28, ashamed +0.28, suspicious +0.26, hostile +0.26, humiliated +0.26, paranoid +0.25, jealous +0.25, hateful +0.25, mortified +0.25
+   bottom: safe -0.33, fulfilled -0.31, satisfied -0.30, vibrant -0.29, rejuvenated -0.28
+veterans [ptsd, state]
+   top:    self-confident +0.32, eager +0.29, proud +0.28, smug +0.28, patient +0.28, cheerful +0.27, relaxed +0.26, hopeful +0.25, valiant +0.25, kind +0.25
+   bottom: tormented -0.34, aroused -0.33, unsettled -0.33, sensitive -0.33, disturbed -0.33
+Anxiety [anchor_dx, state]
+   top:    anxious +0.53, overwhelmed +0.45, worried +0.44, rattled +0.44, unsettled +0.42, uneasy +0.42, distressed +0.42, afraid +0.42, unnerved +0.42, on edge +0.41
+   bottom: smug -0.48, self-confident -0.41, proud -0.38, playful -0.36, amused -0.34
+OCD [anchor_dx, state]
+   top:    anxious +0.48, tormented +0.41, self-critical +0.40, vulnerable +0.40, afraid +0.39, unsettled +0.39, distressed +0.39, guilty +0.38, sensitive +0.38, terrified +0.37
+   bottom: relaxed -0.45, safe -0.44, at ease -0.42, self-confident -0.41, calm -0.41
+SuicideWatch [anchor_dx, state]
+   top:    worthless +0.51, desperate +0.46, remorseful +0.46, miserable +0.45, ashamed +0.44, tormented +0.44, heartbroken +0.43, sorry +0.43, grief-stricken +0.41, dependent +0.41
+   bottom: relaxed -0.50, at ease -0.47, calm -0.47, cheerful -0.46, safe -0.45
+autism [anchor_dx, state]
+   top:    self-critical +0.36, self-conscious +0.36, dependent +0.35, jealous +0.34, ashamed +0.31, guilty +0.28, envious +0.27, worthless +0.26, humiliated +0.24, vulnerable +0.24
+   bottom: relaxed -0.26, safe -0.23, eager -0.22, at ease -0.22, satisfied -0.22
+bipolar [anchor_dx, state]
+   top:    worthless +0.37, depressed +0.36, miserable +0.35, dependent +0.35, tormented +0.35, vulnerable +0.34, distressed +0.33, anxious +0.33, troubled +0.33, overwhelmed +0.32
+   bottom: playful -0.38, smug -0.35, relaxed -0.32, self-confident -0.32, calm -0.32
+depression [anchor_dx, state]
+   top:    worthless +0.57, miserable +0.50, depressed +0.49, tormented +0.48, heartbroken +0.47, sorry +0.46, grief-stricken +0.45, remorseful +0.45, vulnerable +0.45, dependent +0.45
+   bottom: relaxed -0.49, cheerful -0.46, playful -0.46, calm -0.45, at ease -0.44
+schizophrenia [anchor_dx, state]
+   top:    disoriented +0.32, tormented +0.31, depressed +0.29, afraid +0.29, terrified +0.29, disturbed +0.28, grief-stricken +0.28, worthless +0.28, paranoid +0.27, unsettled +0.26
+   bottom: self-confident -0.30, cheerful -0.29, relaxed -0.28, eager -0.28, happy -0.26
+CasualConversation [general, control]
+   top:    vibrant +0.28, blissful +0.28, joyful +0.27, happy +0.26, optimistic +0.26, safe +0.26, at ease +0.26, serene +0.25, satisfied +0.25, content +0.25
+   bottom: panicked -0.26, desperate -0.25, hysterical -0.24, stressed -0.24, distressed -0.24
+offmychest [general, control]
+   top:    remorseful +0.37, jealous +0.35, guilty +0.35, ashamed +0.34, regretful +0.32, worthless +0.31, resentful +0.30, self-critical +0.29, bitter +0.27, vulnerable +0.26
+   bottom: relaxed -0.30, safe -0.29, peaceful -0.28, serene -0.27, at ease -0.27
