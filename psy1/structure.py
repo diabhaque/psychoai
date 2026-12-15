@@ -126,20 +126,23 @@ def main():
     for m, k, l in SETTINGS:
         if not os.path.exists(os.path.join(C.VECTORS, m, k)):
             print("skip", m, k); continue
-        r, keep, c, Z = analyse(m, k, l); rows.append(r); cuts[(m, k, l)] = c
+        r, keep, c, Z = analyse(m, k, l); rows.append(r); cuts[(m, k, l)] = (keep, c)
         if (m, k, l) == ("qwen", "both", 20): plot_clinical(keep, Z, os.path.join(OUT, "dendrogram_clinical_L20.png"), 20)
         print(m, k, l, "done")
     with open(os.path.join(OUT, "structure_results.csv"), "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader()
         w.writerows([{k: (f"{v:.4f}" if isinstance(v, float) else v) for k, v in r.items()} for r in rows])
+    def agree(a, b, c):                                  # ARI on the communities present in both settings
+        (ka, ca), (kb, cb) = cuts[a], cuts[b]; common = [x for x in ka if x in kb]
+        return ari([ca[c][ka.index(x)] for x in common], [cb[c][kb.index(x)] for x in common])
     base = ("qwen", "both", 20); stab = []
     for other in [("qwen", "posts", 20), ("qwen", "comments", 20), ("qwen_abl", "both", 20), ("qwen", "both", 12),
                   ("qwen", "both", 24)]:
         if other in cuts:
-            stab.append((other, *[ari(cuts[base][c], cuts[other][c]) for c in ("kDSM", "kHiTOP")]))
+            stab.append((other, *[agree(base, other, c) for c in ("kDSM", "kHiTOP")]))
     if ("qwen", "posts", 20) in cuts and ("qwen", "comments", 20) in cuts:
         stab.append((("posts", "vs", "comments"),
-                     *[ari(cuts[("qwen", "posts", 20)][c], cuts[("qwen", "comments", 20)][c]) for c in ("kDSM", "kHiTOP")]))
+                     *[agree(("qwen", "posts", 20), ("qwen", "comments", 20), c) for c in ("kDSM", "kHiTOP")]))
     plot_all(os.path.join(OUT, "dendrogram_all_L20.png"))
     r = rows[0]; L = [f"taxonomy_structure, primary setting qwen / both / layer 20, n = {r['n']} clinical communities", ""]
     L.append("1) Bottom-up clusters vs labels (ARI: 0 = chance, 1 = identical; p from 10,000 label shuffles)")

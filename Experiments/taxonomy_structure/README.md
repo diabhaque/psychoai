@@ -1,6 +1,6 @@
 # taxonomy_structure: what taxonomy do the concept vectors suggest, and how does it compare with DSM-5-TR and HiTOP?
 
-**Status:** planned (Dec 2026). Plan fixed before running. Part A runs on a laptop; Part B needs new data.  ·  **Owner:** <name>
+**Status:** Part A run 15 Dec 2026 (plan committed before the run, 6c4f184). Part A runs on a laptop; Part B needs new data.  ·  **Owner:** <name>
 
 Background: Google Doc "Concept Vectors in Psychology - Brainstorming". This experiment covers the tab *Hypotheses /
 Questions* ("is the current diagnostic framework correct?", "does the DSM reflect the natural landscape?") and the
@@ -67,4 +67,21 @@ python -m psy1.structure          # -> Results/structure_results.csv, summary.tx
 (41 clinical communities, DSM and HiTOP colour bars), `dendrogram_all_L20.png` (75 communities, doc groups).
 
 ## Findings
-Not run yet.
+First run, 15 Dec 2026. Primary setting: qwen, both, layer 20, n = 41.
+- **The bottom-up clusters match the DSM chapters better than the HiTOP spectra.** Cut at 11 clusters, ARI with DSM
+  is 0.46 (p < 0.001). Cut at 5 clusters, ARI with HiTOP is 0.23 (p < 0.001). The same holds for qwen_abl and
+  layer 12. At layer 24 HiTOP fits better (0.57, against 0.56 for DSM). This differs from the top-down QAP in
+  `genetics_taxonomy`, where HiTOP added information beyond DSM.
+- **Caveat.** Much of the DSM agreement comes from several communities about the same disorder clustering together
+  (6 eating-disorder, 9 substance, 4 ADHD and 5 persecutory communities). That is partly shared topic and vocabulary,
+  not a finding about the taxonomy. A fairer test uses one community per disorder, or first-person-only text (Part B).
+- **Stability is acceptable.** Posts vs comments ARI is 0.58 at the DSM cut and 0.75 at the HiTOP cut, which meets the
+  0.5 threshold. qwen vs qwen_abl gives 1.00 and 0.97.
+- **No sign of the HiTOP superspectrum level.** Internalizing–somatoform pairs are not closer than other
+  cross-spectrum pairs (gap −0.02, p = 0.59, 34 pairs). Low power was expected.
+- **The groups that emerge** (`dendrogram_clinical_L20.png`):
+  - a first-person distress block of trauma, depression, BPD, schizophrenia, bipolar, anxiety and OCD;
+  - an eating-disorder block;
+  - a recovery block of alcohol, cannabis, opioid and recovery communities;
+  - a separate far branch of persecutory communities, Morgellons, active use (meth, opiates) and veterans.
+  r/schizophrenia sits with mood and anxiety, not with the persecutory communities.

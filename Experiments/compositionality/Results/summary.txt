@@ -1,0 +1,30 @@
+compositionality, primary setting qwen / both / layer 20 (all settings: compose_results.csv)
+
+H1 magnitude (cosine with the direction; length 1 = as far as the source; p vs random groups, 10,000x)
+   persecutory   direction, newage    : cos = +0.442 (p = 0.0132), length = +0.50
+   persecutory   direction, conspiracy: cos = +0.825 (p = 0.0001), length = +0.95
+   schizophrenia direction, newage    : cos = +0.386 (p = 0.8379), length = +0.63
+   schizophrenia direction, conspiracy: cos = +0.147 (p = 0.9989), length = +0.25
+
+H2 common pathology vector p = mean(depression, Anxiety, SuicideWatch, BPD, selfharm) - controls
+   a) differences point the same way: mean pairwise cos = +0.202 (p = 0.0454)
+   b) differences point along p: mean cos = +0.267 (p = 0.0714)
+   c) rank of the clinical community among 74 (1 = nearest; chance about 37): base / +p / +other differences
+           loseit -> EDAnonymous        7 /   3 /   5   (cos of difference with p +0.46)
+            trees -> leaves            29 /   9 /  24   (cos of difference with p +0.59)
+       rheumatoid -> Fibromyalgia       1 /   1 /   1   (cos of difference with p +0.10)
+           eczema -> Morgellons         7 /  11 /  19   (cos of difference with p -0.11)
+          opiates -> OpiatesRecovery    2 /   1 /   2   (cos of difference with p +0.29)
+
+H3 named compositions (rank among the remaining communities; alone -> with self-harm direction)
+   loseit + selfharm -> EDAnonymous: 7 -> 2
+   loseit + selfharm -> AnorexiaNervosa: 11 -> 3
+   loseit + selfharm -> EatingDisorders: 10 -> 5
+   loseit + selfharm -> BingeEatingDisorder: 1 -> 1
+   loseit + selfharm -> proED: 2 -> 6
+   trees + selfharm -> leaves: 28 -> 17
+   opiates + selfharm -> OpiatesRecovery: 2 -> 1
+   schizophrenia + denial: cosine with the persecutory group -0.016 -> gain -0.104; denial ranks 24 of 31 defence/style vectors (top 3: omnipotence +0.312; intellectualization +0.226; humor +0.135)
+
+H4 genetics: PC1 loading vs mean rg, n = 14: rho = -0.22 (p = 0.7762)
+   disorder loading/mean rg: AN 0.07/0.21; OCD 0.68/0.34; SCZ 0.55/0.32; BIP 0.35/0.32; ASD 0.71/0.20; ADHD 0.11/0.39; TS 0.54/0.14; PTSD 0.53/0.52; MD 0.24/0.49; ANX 0.18/0.48; CUD -0.88/0.35; AUD -0.71/0.36; NIC -0.84/0.31; OUD -0.73/0.39

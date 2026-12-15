@@ -1,0 +1,19 @@
+taxonomy_structure, primary setting qwen / both / layer 20, n = 41 clinical communities
+
+1) Bottom-up clusters vs labels (ARI: 0 = chance, 1 = identical; p from 10,000 label shuffles)
+   cut at kDSM: ARI with DSM = 0.463 (p = 0.0001), with HiTOP = 0.374 (p = 0.0001)
+   cut at kHiTOP: ARI with DSM = 0.117 (p = 0.0010), with HiTOP = 0.230 (p = 0.0008)
+
+2) Stability: ARI between clusterings (cut at kDSM, cut at kHiTOP); stable if posts vs comments >= 0.5
+   qwen posts 20 vs qwen/both/20: 1.000, 0.987
+   qwen comments 20 vs qwen/both/20: 0.588, 0.775
+   qwen_abl both 20 vs qwen/both/20: 1.000, 0.972
+   qwen both 12 vs qwen/both/20: 0.799, 0.890
+   qwen both 24 vs qwen/both/20: 0.799, 0.492
+   posts vs comments (qwen, 20): 0.576, 0.753
+
+3) Hierarchy (QAP, 5,000 node permutations)
+   beta same spectrum = 0.331 (p = 0.0118), beta same superspectrum = -0.017 (p = 0.5877)
+   different spectrum, same vs different superspectrum: -0.017 (p = 0.5877, 34 pairs in the 'same' cell)
+
+All settings: structure_results.csv

@@ -1,6 +1,6 @@
 # compositionality: do the concept vectors add up like the doc's "pathology + X = Y" ideas?
 
-**Status:** planned (Dec 2026). Plan fixed before running. Part A runs on a laptop; Part B (steering) on the cluster.  ·  **Owner:** <name>
+**Status:** Part A run 15 Dec 2026 (plan committed before the run, 6c4f184). Part A runs on a laptop; Part B (steering) on the cluster.  ·  **Owner:** <name>
 
 Background: Google Doc "Concept Vectors in Psychology - Brainstorming", tab *Experiments > SchizoType cluster*
 ("Pathology vector + Denial vector + ... = ...", "is magical thinking a lesser magnitude form of psychosis?", "is
@@ -75,4 +75,32 @@ python -m psy1.compose            # -> Results/compose_results.csv, summary.txt,
 the persecutory direction vs length along it, one point per community).
 
 ## Findings
-Not run yet.
+First run, 15 Dec 2026. Primary setting: qwen, both, layer 20. All settings agree within a few hundredths
+(`compose_results.csv`).
+- **H1, partly supported, with a major caveat.** New Age communities point along the persecutory direction:
+  mean cosine 0.44 (p = 0.013 against random groups of 7), at about half its length (0.50). Conspiracy communities
+  are almost on it (cosine 0.83, length 0.95). There is no alignment with the r/schizophrenia direction (p = 0.84).
+  **Caveat:** in `h1_magnitude_L20.png` all 75 communities fall on one line. The persecutory direction is close to
+  the main axis of the whole space, which runs from first-person distress to topic-focused, informational text.
+  "Same direction, smaller length" may therefore mean "less personal, more about a belief system" rather than "weak
+  psychosis". Next step: remove that axis (or use first-person-only text, `reddit_v2`) and test again.
+- **H2, weak support for a common pathology vector.**
+  - The five clinical-minus-matched differences point somewhat the same way: mean cosine 0.20, p = 0.045.
+  - Their alignment with `p` is 0.27 (p = 0.07).
+  - Adding `p` moves the matched community toward the clinical one in 3 of 5 pairs:
+    - loseit → EDAnonymous, rank 7 → 3;
+    - trees → leaves, rank 29 → 9;
+    - opiates → OpiatesRecovery, rank 2 → 1.
+  - Fibromyalgia was already nearest at rank 1, so `p` adds nothing there.
+  - Morgellons gets worse (7 → 11), which fits the idea that Morgellons is not distress-framed.
+- **H3, named compositions.**
+  - **Diet and weight + self-harm moves toward the eating-disorder communities.** EDAnonymous goes 7 → 2,
+    AnorexiaNervosa 11 → 3, EatingDisorders 10 → 5; proED does not improve (2 → 6). Cannabis + self-harm → leaves:
+    28 → 17. Opiates + self-harm → OpiatesRecovery: 2 → 1.
+  - **Psychosis + denial is not supported.** Adding denial moves schizophrenia *away* from the persecutory group
+    (rank 24 of 31). The defences that move it toward the group are omnipotence (+0.31) and intellectualization
+    (+0.23). This matches the grandiose and intellectualizing profile found in `defenses`.
+- **H4, not supported as specified.** The first principal component of the 14 disorders turned out to be a
+  substance-recovery vs everything-else axis, not a general factor. Its loadings do not track genetic generality
+  (rho = −0.22, p = 0.78, n = 14). A loading on `p` instead of PC1 would be a better measure of "general
+  pathology". It would be exploratory now, because the plan named PC1.
