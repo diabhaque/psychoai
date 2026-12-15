@@ -63,6 +63,8 @@ goes, how experiments are laid out, and what must never be committed.
 | [steering](Experiments/steering/) | Does adding a vector make the model write like that community? | Yes: at full strength the steered text is ranked 1st of 68 by an independent classifier |
 | [defenses](Experiments/defenses/) | Do vectors for defence mechanisms (DMRS) work, and where do communities fall? | The vectors recover the DMRS hierarchy and track human-coded maturity (ρ = 0.32) |
 | [genetics_taxonomy](Experiments/genetics_taxonomy/) | Does text similarity follow genetic correlations, DSM, HiTOP? | Mantel r = 0.48 with PGC 2025 (14 disorders, p < 0.001); HiTOP adds beyond DSM |
+| [taxonomy_structure](Experiments/taxonomy_structure/) | Which taxonomy emerges bottom-up; closer to DSM or HiTOP? | planned (Dec 2026) |
+| [compositionality](Experiments/compositionality/) | Do vectors add up ("pathology + X = Y", magical thinking as weak psychosis)? | planned (Dec 2026) |
 
 ## People and contact
 

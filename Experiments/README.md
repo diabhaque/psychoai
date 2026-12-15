@@ -11,3 +11,5 @@ copy `_template/` and fill in its README before writing code. Put the code in `p
 | [steering](steering/) | `psy1.steer`, `psy1.steer_eval` | cluster |
 | [defenses](defenses/) | `psy1.defenses`, `psy1.defvec`, `psy1.ordered` | cluster (texts, states), laptop (redraw) |
 | [genetics_taxonomy](genetics_taxonomy/) | `psy1.taxonomy`, `psy1.taxplots`, `psy1.layerwise` | laptop (all-layer curve: cluster) |
+| [taxonomy_structure](taxonomy_structure/) | `psy1.structure` | laptop; Part B (first-person data) cluster |
+| [compositionality](compositionality/) | `psy1.compose` | laptop; Part B (steering) cluster |
